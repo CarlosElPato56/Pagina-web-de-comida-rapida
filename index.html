@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="menu container">
+      <a href="#" class="logo">logo</a>
+      <input type="checkbox" id="menu">
+      <label for="menu">
+        <img src="imagen/menu.png" class="menu-icono" alt="menu">
+      </label>
+      <nav class="navbar">
+        <ul>
+          <li><a href="#">Inicio</a></li>
+          <li><a href="#">Servicios</a></li>
+          <li><a href="#">Productos</a></li>
+          <li><a href="#">Contacto</a></li>
+        </ul>
+      </nav>
+      <div>
+        <ul>
+          <li class="submenu">
+            <img src="imagen/car.png" id="ima-carrito" alt="carrito">
+            <div id="carrito">
+              <table id="lista-carrito">
+                <thead>
+                  <tr>
+                    <th>Imagen</th>
+                    <th>Nombre</th>
+                    <th>Precio</th>
+                    <th></th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table> 
+              <a href="#" id="vaciar-carrito" class="btn-2">Vaciar carrito</a> 
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="header-content container">
+      <div class="header-txt">
+        <span>Ofertas</span>
+        <h1>Comidas rápidas</h1>
+        <p>
+          ¿Antojo de algo rico y rápido? Descubre nuestras especialidades que combinan sabor, velocidad y precios irresistibles. ¡Tu próxima comida favorita está aquí!
+        </p>
+        <a href="#" class="btn-1">Información</a> 
+      </div>
+      <div class="header-img">
+        <img src="imagen/hamburgesa.png" alt="Hamburguesa">
+      </div>
+    </div>
+  </header>
+
+  <section class="information container">
+    <div class="information-content"> 
+      <div class="information-1">
+        <img src="imagen/i1.svg" alt="">
+        <h3>Horario</h3>
+        <p>De 2 de la tarde hasta 9 de la noche</p>
+      </div>
+      <div class="information-1"> 
+        <img src="imagen/i2.svg" alt="">
+        <h3>formas de pago</h3>
+        <p>Efectivo, Nequi y bancolombia</p>
+      </div>
+      <div class="information-1"> 
+        <img src="imagen/i3.svg" alt="">
+        <h3>Domicilios</h3>
+        <p>Domicilios a toda cali</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="oferts container">
+    <div class="ofert-1">
+      <img src="imagen/f1.png" alt="">
+      <h3>Oferta</h3>
+      <p>Premium</p>
+    </div>
+    <div class="ofert-1"> 
+      <img src="imagen/f4.png" alt="">
+      <h3>Sandwich</h3>
+      <p>Sandwich 15+5 CM</p>
+    </div>
+    <div class="ofert-1"> 
+      <img src="imagen/f2.png" alt="">
+      <h3>pizza completa</h3>
+      <p>Con queso adiccional</p>
+    </div>
+    <div class="ofert-1"> 
+      <img src="imagen/f3.png" alt="">
+      <h3>Empanadas</h3>
+      <p>30 empanadas x $25000</p>
+    </div>
+  </section>
+
+  <main class="products container" id="lista-1">
+    <h2>Productos destacados</h2>
+    <div class="product-content">
+      <div class="product">
+        <img src="imagen/hamburgesa.png" alt="">
+        <h3>Hamburguesas</h3>
+        <p class="precio">$20.000</p>
+        <a href="#" class="agregar-carrito btn-2" data-id="1">Agregar al carrito</a>
+      </div>
+      <div class="product">
+        <img src="imagen/f2.png" alt="">
+        <h3>Pizza</h3>
+        <p class="precio">$15.000</p>
+        <a href="#" class="agregar-carrito btn-2" data-id="2">Agregar al carrito</a>
+      </div>
+      <div class="product">
+        <img src="imagen/f3.png" alt="">
+        <h3>10 Empanadas</h3>
+        <p class="precio">$12.000</p>
+        <a href="#" class="agregar-carrito btn-2" data-id="3">Agregar al carrito</a>
+      </div>
+      <div class="product">
+        <img src="imagen/f4.png" alt="">
+        <h3>Sandwich</h3>
+        <p class="precio">$16.000</p>
+        <a href="#" class="agregar-carrito btn-2" data-id="4">Agregar al carrito</a>
+      </div>
+      <div class="product">
+        <img src="imagen/f5.png" alt="">
+        <h3>Salchipapa</h3>
+        <p class="precio">$10.000</p>
+        <a href="#" class="agregar-carrito btn-2" data-id="5">Agregar al carrito</a>
+      </div>
+      <div class="product">
+        <img src="imagen/f6.png" alt="">
+        <h3>Donas</h3>
+        <p class="precio">$8.000</p>
+        <a href="#" class="agregar-carrito btn-2" data-id="6">Agregar al carrito</a>
+      </div>
+      <div class="product">
+        <img src="imagen/f7.png" alt="">
+        <h3>Burrito</h3>
+        <p class="precio">$10.000</p>
+        <a href="#" class="agregar-carrito btn-2" data-id="7">Agregar al carrito</a>
+      </div>
+      <div class="product">
+        <img src="imagen/f8.png" alt="">
+        <h3>Picada</h3>
+        <p class="precio">$11.000</p>
+        <a href="#" class="agregar-carrito btn-2" data-id="8">Agregar al carrito</a>
+      </div>
+    </div>
+  </main>
+
+  <section class="service">
+    <div class="service-1"> 
+      <img class="store" src="imagen/pri1.jpg" alt="">
+    </div>
+    <div class="service-2">
+      <img class="store" src="imagen/Pri2.jpg" alt="">
+    </div>
+    <div class="service-3"> 
+      <img class="store" src="imagen/pri3.jpg" alt="">
+    </div>
+  </section>
+
+  <section class="contact container"> 
+    <form>
+      <input type="email" placeholder="Correo">
+      <input type="submit" class="btn-3" value="Enviar">
+    </form>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-content container">
+      <div class="link">
+        <h3>Lorem</h3>
+        <ul>
+          <li><a href="#">Lorem</a></li>
+          <li><a href="#">Lorem</a></li>
+          <li><a href="#">Lorem</a></li>
+          <li><a href="#">Lorem</a></li>
+        </ul>
+      </div>
+      <div class="link">
+        <h3>Lorem</h3>
+        <ul>
+          <li><a href="#">Lorem</a></li>
+          <li><a href="#">Lorem</a></li>
+          <li><a href="#">Lorem</a></li>
+          <li><a href="#">Lorem</a></li>
+        </ul>
+      </div>
+      <div class="link">
+        <h3>Lorem</h3>
+        <ul>
+          <li><a href="#">Lorem</a></li>
+          <li><a href="#">Lorem</a></li>
+          <li><a href="#">Lorem</a></li>
+          <li><a href="#">Lorem</a></li>
+        </ul>
+      </div>
+      <div class="link">
+        <h3>Lorem</h3>
+        <ul>
+          <li><a href="#">Lorem</a></li>
+          <li><a href="#">Lorem</a></li>
+          <li><a href="#">Lorem</a></li>
+      </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
